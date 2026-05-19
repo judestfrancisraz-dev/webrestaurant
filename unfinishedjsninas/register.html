@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="tp"></div>
+
+  <nav>
+    <div class="logo">
+      <span class="line"></span>
+      <h1 class="txtlog">Restaurant</h1>
+      <span class="line"></span>
+    </div>
+    <div class="nav-links">
+    <a href="index.html" class="menu-nav-btn">მენიუ</a>
+    <a href="register.html" class="menu-nav-btn">რეგისტრაცია</a>
+    <a href="caaaaaart.html" class="cart">
+      <span class="carttext">კალათა</span>
+      <span class="cartcount" id="cartcount">0</span>
+    </a>
+  </div>
+  </div>
+  </nav>
+
+
+    <h2>Sign Up</h2>
+ 
+  <label>First Name</label>
+  <input type="text" id="firstName">
+ 
+  <label>Last Name</label>
+  <input type="text" id="lastName">
+ 
+  <label>Age</label>
+  <input type="number" id="age">
+ 
+  <label>Email</label>
+  <input type="email" id="email">
+ 
+  <label>Password</label>
+  <input type="password" id="password">
+ 
+  <label>Address</label>
+  <input type="text" id="address">
+ 
+  <label>Phone</label>
+  <input type="tel" id="phone">
+ 
+  <label>Zipcode</label>
+  <input type="text" id="zipcode">
+ 
+  <label>Avatar URL</label>
+  <input type="url" id="avatar">
+ 
+  <label>Gender</label>
+  <select id="gender">
+    <option value="MALE">MALE</option>
+    <option value="FEMALE">FEMALE</option>
+  </select>
+ 
+  <button onclick="signUp()">Register</button>
+  <p id="result"></p>
+
+
+  <script src="./register.js"></script>
+</body>
+</html>
